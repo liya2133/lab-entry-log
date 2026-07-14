@@ -21,7 +21,7 @@ const AddLog = () => {
     const readValue = () => {
         console.log(input)
 
-        axios.post("http://localhost:3000/add-data", input)
+        axios.post("http://localhost:3000/add-log", input)
             .then((response) => {
                 console.log(response.data)
                 alert("Log Added Successfully")
